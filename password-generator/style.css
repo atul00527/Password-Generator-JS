@@ -1,11 +1,11 @@
 @import url(https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
 
 :root {
-  --primary-color: #2b5876;
+  --primary-color: #0d84d3;
   --secondary-color: #4e4376;
-  --weak-color: #fc8181;
-  --medium-color: #fbd38d;
-  --strong-color: #68d391;
+  --weak-color: #da1212;
+  --medium-color: #ec9f1a;
+  --strong-color: #68e44f;
 }
 
 *{
@@ -76,7 +76,7 @@ h1::after {
   padding-right: 50px;
   border: none;
   background: transparent;
-  color: #4a5568;
+  color: #16181b;
   letter-spacing: 1px;
   outline: none;
   border-radius: 10px;
@@ -84,7 +84,7 @@ h1::after {
 
 #copy-btn {
   cursor: pointer;
-  color: #718096;
+  color: #333841;
   font-size: 1.1rem;
   width: 35px;
   height: 35px;
